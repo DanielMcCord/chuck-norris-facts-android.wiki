@@ -10,7 +10,9 @@ The user will have the ability to choose from the following categories or random
 By default, explicit content is disabled. Users will have the option to enable.
 
 Once a category is selected a recyclerView will allow the user to scroll through a set number of facts.
-The user will have the ability to fetch additional facts to be added to the list. 
+The user will have the ability to fetch additional facts to be added to the list.
+The user will also be able to share the facts with others.
+ 
 
 
 

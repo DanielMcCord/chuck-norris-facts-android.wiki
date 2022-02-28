@@ -2,7 +2,7 @@
 CHUCK NORRIS FACTS GENERATOR
 CSD 230 FINAL PROJECT
 
-This App will allow a user to access over 9000 Chuck Norris facts from a JSON web API.
+This app, written in Kotlin, will allow a user to access over 9000 Chuck Norris facts from a JSON web API.
 The user will have the ability to choose from the following categories or randomly select from all categories:
 
 ["animal","career","celebrity","dev","explicit","fashion","food","history","money","movie","music","political","religion","science","sport","travel"]
